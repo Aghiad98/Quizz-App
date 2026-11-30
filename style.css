@@ -1,0 +1,238 @@
+*{
+    margin: 0 ;
+    padding: 0 ;
+    box-sizing: border-box;
+}
+.quiz-App{
+    width: 800px;
+    margin: 30px auto;
+    background-color: rgb(249, 245, 245);
+    padding: 20px;
+}
+.quiz-info{
+    background-color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: rgb(1, 1, 109);
+    margin-bottom: 20px;
+}
+.quiz-question{
+    background-color: #fff;
+    font-size: 1.6rem;
+    font-weight: bold;
+    padding: 20px;
+}
+.answers-area{
+     background-color: #fff;
+     padding:0 20px;
+}
+.answer{
+    padding: 20px;
+}
+.answer:not(:last-child){
+    border-bottom: 1px solid #cfcfcf;
+}
+.answer input[type="Radio"]:checked +label{
+    color: rgb(25, 25, 169);
+}.answer input:hover{
+    cursor: pointer;
+}
+.answer label{
+    cursor: pointer;
+    font-weight: bold;
+    color: #777;
+    font-size: 1rem;
+    padding-left: 5px;
+    position: relative;
+    top: -3px;
+}
+.submit-button{
+    margin: auto;
+    width: 80%;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(25, 25, 169);
+    color: #fff;
+    padding: 20px; 
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+.submit-button:hover{
+    border: 1px solid rgb(25, 25, 169);
+    background-color: #fff;
+    color: #777;
+}
+/* .submit-button:focus{
+    border: none;
+} */
+.bullet{
+    border-top: 1px solid #cfcfcf;
+    display: flex;
+    margin: 20px auto;
+    background-color: #fff;
+    height: 60px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+.spans{
+    
+    display: flex;
+}
+.bullet .spans span{
+    width: 20px;
+    height: 20px;
+    background-color: #cfcfcf;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+.bullet .spans .correct{
+    background-color: rgb(26, 255, 0);
+}
+.bullet .spans .wrong{
+    background-color: rgb(255, 4, 0);
+}
+.result{
+    font-weight: bolder;
+    font-size: 1.2rem;
+    
+}
+.result span{
+    color: lightseagreen;
+}
+
+
+
+/* Result Section */
+.result {
+    display: none;
+    width: 100%;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 35px;
+    text-align: center;
+    background: linear-gradient(145deg, #1e293b, #111827);
+    color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    animation: showResult 0.5s ease;
+}
+
+.result h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #f8fafc;
+}
+
+/* Final Score */
+.final-score {
+    font-size: 52px;
+    font-weight: 800;
+    color: #38bdf8;
+    margin: 20px 0 10px;
+}
+
+.percentage {
+    font-size: 22px;
+    font-weight: 600;
+    color: #a78bfa;
+    margin-bottom: 30px;
+}
+
+/* Statistics */
+.correct-answers,
+.incorrect-answers,
+.unanswered-questions {
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.correct-answers {
+    background: rgba(34, 197, 94, 0.12);
+    color: #4ade80;
+    border-left: 4px solid #22c55e;
+}
+
+.incorrect-answers {
+    background: rgba(239, 68, 68, 0.12);
+    color: #f87171;
+    border-left: 4px solid #ef4444;
+}
+
+.unanswered-questions {
+    background: rgba(234, 179, 8, 0.12);
+    color: #facc15;
+    border-left: 4px solid #eab308;
+}
+
+/* Restart Button */
+.restart-button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.restart-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+.restart-button:active {
+    transform: scale(0.98);
+}
+
+/* Animation */
+@keyframes showResult {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 991px)  {
+    .quiz-App{
+        width: 600px;
+    }
+    .result {
+        width: 90%;
+        padding: 25px 18px;
+    }
+}
+@media (max-width: 600px) {
+    .quiz-App{
+        width: 500px;
+    }
+    .result {
+        width: 90%;
+        padding: 25px 18px;
+    }
+
+    .result h2 {
+        font-size: 23px;
+    }
+
+    .final-score {
+        font-size: 42px;
+    }
+}

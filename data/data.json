@@ -1,0 +1,456 @@
+{
+  "quiz": {
+    "title": "Front-End Development Quiz",
+    "description": "Comprehensive quiz for testing knowledge in HTML, CSS, JavaScript, and React.",
+    "categories": {
+      "html": [
+        {
+          "id": 1,
+          "question": "Which HTML element is used to define the most important heading?",
+          "options": [
+            "<head>",
+            "<h6>",
+            "<h1>",
+            "<header>"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": 2,
+          "question": "Which attribute is used to specify the URL of the page a link goes to?",
+          "options": [
+            "src",
+            "href",
+            "link",
+            "target"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 3,
+          "question": "Which HTML element is used to create an unordered list?",
+          "options": [
+            "<ol>",
+            "<li>",
+            "<list>",
+            "<ul>"
+          ],
+          "correctAnswer": 3
+        },
+        {
+          "id": 4,
+          "question": "What is the primary purpose of Semantic HTML elements?",
+          "options": [
+            "To automatically apply modern CSS styles",
+            "To provide meaning to web pages, improving accessibility and SEO",
+            "To speed up JavaScript execution time",
+            "To secure forms against cross-site scripting"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 5,
+          "question": "Which HTML tag is correctly used to embed an image?",
+          "options": [
+            "<img>",
+            "<image>",
+            "<pic>",
+            "<src>"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 6,
+          "question": "Which attribute provides alternate text for an image if it cannot be displayed?",
+          "options": [
+            "title",
+            "src",
+            "alt",
+            "description"
+          ],
+          "correctAnswer": 2
+        },
+        {
+          "id": 7,
+          "question": "Which element is used to create a table in HTML?",
+          "options": [
+            "<grid>",
+            "<table>",
+            "<tab>",
+            "<t>"
+          ],
+          "correctAnswer": 1
+        },
+        {
+          "id": 8,
+          "question": "Which input type creates a single-line text input field?",
+          "options": [
+            "<input type=\"text\">",
+            "<input type=\"textfield\">",
+            "<textarea>",
+            "<input type=\"string\">"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 9,
+          "question": "What is the correct document type declaration for HTML5?",
+          "options": [
+            "<!DOCTYPE html>",
+            "<!DOCTYPE HTML5>",
+            "<doctype html>",
+            "<?xml version=\"1.0\"?>"
+          ],
+          "correctAnswer": 0
+        },
+        {
+          "id": 10,
+          "question": "Which element contains metadata and links to external resources for the HTML document?",
+          "options": [
+            "<body>",
+            "<meta>",
+            "<head>",
+            "<header>"
+          ],
+          "correctAnswer": 2
+        }
+      ],
+  "css": [
+    {
+      "id": 1,
+      "question": "What does CSS stand for?",
+      "options": [
+        "Computer Style Sheets",
+        "Cascading Style Sheets",
+        "Creative Style System",
+        "Colorful Style Sheets"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Which CSS property is used to change the text color?",
+      "options": [
+        "font-style",
+        "background-color",
+        "color",
+        "text-decoration"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "question": "Which CSS property creates space between an element's content and its border?",
+      "options": [
+        "margin",
+        "padding",
+        "gap",
+        "spacing"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 4,
+      "question": "Which property is used to create a Flexbox layout?",
+      "options": [
+        "display: flex",
+        "position: flex",
+        "flex: display",
+        "layout: flex"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "Which CSS rule is used to apply styles based on screen size?",
+      "options": [
+        "@keyframes",
+        "@supports",
+        "@container",
+        "@media"
+      ],
+      "correctAnswer": 3
+    },
+    {
+    "id": 6,
+    "question": "What does CSS specificity determine?",
+    "options": [
+        "The size of an element",
+        "Which CSS rule takes priority",
+        "The loading speed of a page",
+        "The number of HTML elements"
+    ],
+    "correctAnswer": 1
+},
+{
+    "id": 7,
+    "question": "What does box-sizing: border-box do?",
+    "options": [
+        "Includes padding and border in the element's total width and height",
+        "Removes the element's padding",
+        "Changes the element to flexbox",
+        "Hides the element"
+    ],
+    "correctAnswer": 0
+},
+{
+    "id": 8,
+    "question": "Which position value positions an element relative to the browser viewport?",
+    "options": [
+        "static",
+        "relative",
+        "absolute",
+        "fixed"
+    ],
+    "correctAnswer": 3
+},
+{
+    "id": 9,
+    "question": "Which pseudo-element inserts content before an element's content?",
+    "options": [
+        "::after",
+        "::before",
+        ":hover",
+        ":focus"
+    ],
+    "correctAnswer": 1
+},
+{
+    "id": 10,
+    "question": "What is 1rem relative to by default?",
+    "options": [
+        "The parent element's font size",
+        "The viewport width",
+        "The root element's font size",
+        "The browser window height"
+    ],
+    "correctAnswer": 2
+}
+  ],
+  "js": [
+    {
+      "id": 1,
+      "question": "Which keyword is used to declare a block-scoped variable that cannot be reassigned?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "static"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "question": "What is the difference between == and === in JavaScript?",
+      "options": [
+        "There is no difference",
+        "=== compares value and type",
+        "== compares value and type",
+        "=== only works with strings"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "Which array method returns a new array containing the results of calling a function on every element?",
+      "options": [
+        "map()",
+        "filter()",
+        "find()",
+        "forEach()"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "question": "What is Event Delegation?",
+      "options": [
+        "Adding an event listener to every element",
+        "Handling events through a common parent element",
+        "Removing event listeners",
+        "Creating custom events only"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "What does the await keyword do?",
+      "options": [
+        "Stops the entire browser",
+        "Creates a new Promise",
+        "Waits for a Promise to settle before continuing the async function",
+        "Repeats a function"
+      ],
+      "correctAnswer": 2
+    },
+    {
+    "id": 6,
+    "question": "What is a closure in JavaScript?",
+    "options": [
+        "A function that remembers its outer scope",
+        "A method for deleting variables",
+        "A type of loop",
+        "A way to stop an event"
+    ],
+    "correctAnswer": 0
+},
+{
+    "id": 7,
+    "question": "Which syntax is used for object destructuring?",
+    "options": [
+        "const name = object.name",
+        "const { name } = object",
+        "const [name] = object",
+        "const object => name"
+    ],
+    "correctAnswer": 1
+},
+{
+    "id": 8,
+    "question": "What does the filter() method return?",
+    "options": [
+        "A single matching element",
+        "A number",
+        "A new array containing elements that pass the condition",
+        "The original array with all elements removed"
+    ],
+    "correctAnswer": 2
+},
+{
+    "id": 9,
+    "question": "What is event bubbling?",
+    "options": [
+        "An event moving from a parent to its children",
+        "An event moving from the target element up through its ancestors",
+        "An event being deleted",
+        "An event running only once"
+    ],
+    "correctAnswer": 1
+},
+{
+    "id": 10,
+    "question": "Which method converts a JSON string into a JavaScript object?",
+    "options": [
+        "JSON.stringify()",
+        "JSON.parse()",
+        "JSON.convert()",
+        "JSON.object()"
+    ],
+    "correctAnswer": 1
+}
+  ],
+  "react": [
+    {
+      "id": 1,
+      "question": "What is React?",
+      "options": [
+        "A JavaScript library for building user interfaces",
+        "A programming language",
+        "A database management system",
+        "A CSS framework"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "What does JSX stand for?",
+      "options": [
+        "JavaScript XML",
+        "Java Syntax Extension",
+        "JavaScript Extra",
+        "JSON XML"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 3,
+      "question": "Which React Hook is used to manage component state?",
+      "options": [
+        "useEffect",
+        "useRef",
+        "useState",
+        "useContext"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Why do we use the key prop when rendering lists in React?",
+      "options": [
+        "To add CSS styles",
+        "To help React identify elements between renders",
+        "To create event listeners",
+        "To update the browser URL"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "Which React Hook is commonly used to handle side effects?",
+      "options": [
+        "useState",
+        "useMemo",
+        "useReducer",
+        "useEffect"
+      ],
+      "correctAnswer": 3
+    },
+    {
+    "id": 6,
+    "question": "What are props in React?",
+    "options": [
+        "A way to pass data from a parent component to a child component",
+        "A way to update the browser",
+        "A type of CSS selector",
+        "A method for deleting components"
+    ],
+    "correctAnswer": 0
+},
+{
+    "id": 7,
+    "question": "What is a controlled component in React?",
+    "options": [
+        "A component controlled by CSS",
+        "A component whose form input value is controlled by React state",
+        "A component that cannot receive props",
+        "A component that renders only once"
+    ],
+    "correctAnswer": 1
+},
+{
+    "id": 8,
+    "question": "When does useEffect run if its dependency array is empty?",
+    "options": [
+        "After every render",
+        "Only when a button is clicked",
+        "After the component's initial mount",
+        "Before the component renders"
+    ],
+    "correctAnswer": 2
+},
+{
+    "id": 9,
+    "question": "Why does React use the key prop when rendering lists?",
+    "options": [
+        "To style list items",
+        "To help React identify elements between renders",
+        "To create a unique CSS class",
+        "To prevent components from receiving props"
+    ],
+    "correctAnswer": 1
+},
+{
+    "id": 10,
+    "question": "What is the purpose of lifting state up in React?",
+    "options": [
+        "To move shared state to a common parent component",
+        "To move CSS into JavaScript",
+        "To delete unused components",
+        "To make a component render faster in every situation"
+    ],
+    "correctAnswer": 0
+}
+  ]
+}
+    }
+  }
